@@ -1,0 +1,460 @@
+﻿<canvas id="0:1" name="Page 1" x="0" y="0" width="0" height="0">
+  <frame id="10:201" name="Welcome" x="-426" y="424" width="393" height="852" />
+  <frame id="10:218" name="Login" x="50" y="424" width="390" height="852">
+    <frame id="10:219" name="Container" x="0" y="40" width="390" height="812">
+      <rounded-rectangle id="10:220" name="Interactive Ambient Header Banner" x="0" y="0" width="390" height="24" />
+      <frame id="10:221" name="Dual Mode Segmented Tab Control:margin" x="0" y="24" width="390" height="305">
+        <rounded-rectangle id="10:583" name="Logotipo de FÃ­sica AR con Ã¡tomo 1" x="66.5" y="8" width="257" height="257" />
+      </frame>
+      <frame id="10:222" name="Dual Mode Segmented Tab Control" x="32" y="329" width="326" height="52">
+        <frame id="10:223" name="Tab" x="4" y="4" width="159" height="44">
+          <frame id="10:224" name="Container" x="20.595001220703125" y="14.5" width="15" height="15">
+            <vector id="10:225" name="Icon" x="0" y="0" width="15" height="15" />
+          </frame>
+          <text id="10:226" name="Text" x="43.595001220703125" y="12" width="94.80999755859375" height="20" />
+        </frame>
+        <frame id="10:227" name="Tab" x="163" y="4" width="159" height="44">
+          <frame id="10:228" name="Container" x="19.708332061767578" y="15.333333969116211" width="18.33333396911621" height="13.333333015441895">
+            <vector id="10:229" name="Icon" x="0" y="0" width="18.33333396911621" height="13.333333015441895" />
+          </frame>
+          <text id="10:230" name="Text" x="46.041664123535156" y="12" width="93.25" height="20" />
+        </frame>
+      </frame>
+      <frame id="10:242" name="FORM 1: INICIAR SESIÃN:margin" x="0" y="381" width="390" height="282">
+        <frame id="10:243" name="FORM 1: INICIAR SESIÃN" x="0" y="16" width="390" height="266">
+          <frame id="10:255" name="Login Fields" x="16" y="0" width="358" height="154">
+            <frame id="10:256" name="Container" x="0" y="0" width="358" height="72">
+              <frame id="10:257" name="Label" x="0" y="0" width="358" height="18">
+                <frame id="10:258" name="Container" x="0" y="1" width="151.1999969482422" height="16">
+                  <text id="10:259" name="Text" x="0" y="0" width="151.1999969482422" height="16" />
+                </frame>
+                <frame id="10:260" name="Container" x="289.20001220703125" y="0" width="68.80000305175781" height="18">
+                  <text id="10:261" name="Text" x="0" y="0" width="68.80000305175781" height="18" />
+                </frame>
+              </frame>
+              <frame id="10:262" name="Container" x="0" y="24" width="358" height="48">
+                <frame id="10:263" name="Input" x="0" y="0" width="358" height="48">
+                  <frame id="10:264" name="Container" x="44" y="15.5" width="298" height="17">
+                    <text id="10:265" name="estudiante@instituto.edu" x="0" y="0" width="298" height="17" />
+                  </frame>
+                </frame>
+                <vector id="10:266" name="Icon" x="15.666666984558105" y="15.666666984558105" width="16.66666603088379" height="16.66666603088379" />
+              </frame>
+            </frame>
+            <frame id="10:267" name="Container" x="0" y="84" width="358" height="70">
+              <frame id="10:268" name="Container" x="0" y="0" width="358" height="16">
+                <frame id="10:269" name="Label" x="0" y="0" width="70.80000305175781" height="16">
+                  <text id="10:270" name="Text" x="0" y="0" width="70.80000305175781" height="16" />
+                </frame>
+                <frame id="10:271" name="Link" x="241.08999633789062" y="1" width="116.91000366210938" height="14">
+                  <text id="10:272" name="Text" x="0" y="0" width="116.91000366210938" height="14" />
+                </frame>
+              </frame>
+              <frame id="10:273" name="Container" x="0" y="22" width="358" height="48">
+                <frame id="10:274" name="Input" x="0" y="0" width="358" height="48">
+                  <frame id="10:275" name="Container" x="44" y="15.5" width="266" height="17">
+                    <text id="10:276" name="â¢â¢â¢â¢â¢â¢â¢â¢â¢â¢â¢â¢" x="0" y="0" width="266" height="17" />
+                  </frame>
+                </frame>
+                <vector id="10:277" name="Icon" x="17.33333396911621" y="14.833333015441895" width="13.333333015441895" height="17.5" />
+                <frame id="10:278" name="Button - Mostrar u ocultar contraseÃ±a" x="314" y="6" width="36" height="36">
+                  <frame id="10:279" name="Container" x="8.833333015441895" y="11.75" width="18.33333396911621" height="12.5">
+                    <vector id="10:280" name="Icon" x="0" y="0" width="18.33333396911621" height="12.5" />
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="10:281" name="Quick Check options:margin" x="16" y="170" width="358" height="24">
+            <frame id="10:282" name="Quick Check options" x="0" y="4" width="358" height="20">
+              <frame id="10:283" name="Label" x="0" y="0" width="192.66000366210938" height="20">
+                <rounded-rectangle id="10:284" name="Input" x="0" y="0" width="20" height="20" />
+                <frame id="10:285" name="Container" x="28" y="3" width="164.66000366210938" height="14">
+                  <text id="10:286" name="Text" x="0" y="0" width="164.66000366210938" height="14" />
+                </frame>
+              </frame>
+              <frame id="10:287" name="Container" x="302.17333984375" y="3" width="55.82666778564453" height="14">
+                <frame id="10:288" name="Container" x="0" y="0.33333349227905273" width="10.666666984558105" height="13.333333015441895">
+                  <vector id="10:289" name="Icon" x="0" y="0" width="10.666666984558105" height="13.333333015441895" />
+                </frame>
+                <text id="10:290" name="Text" x="14.666666984558105" y="0" width="41.15999984741211" height="14" />
+              </frame>
+            </frame>
+          </frame>
+          <frame id="10:291" name="Button - Main Submit Action:margin" x="38.5" y="210" width="313" height="56">
+            <frame id="10:292" name="Button - Main Submit Action" x="0" y="8" width="313" height="48">
+              <rounded-rectangle id="10:293" name="Button - Main Submit Action:shadow" x="0" y="0" width="313" height="48" />
+              <frame id="10:294" name="Container" x="65.49833679199219" y="14" width="160.6699981689453" height="20">
+                <text id="10:295" name="Text" x="0" y="0" width="160.6699981689453" height="20" />
+              </frame>
+              <frame id="10:296" name="Container" x="234.1683349609375" y="17.33333396911621" width="13.333333015441895" height="13.333333015441895">
+                <vector id="10:297" name="Icon" x="0" y="0" width="13.333333015441895" height="13.333333015441895" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <frame id="10:318" name="Home" x="623" y="407" width="390" height="1564">
+    <frame id="10:319" name="Main" x="0" y="0" width="390" height="1564">
+      <frame id="10:320" name="Container" x="0" y="64" width="390" height="1404">
+        <frame id="10:321" name="Saludo &amp; Estado Gamificado / Resumen Neurocognitivo:margin" x="16" y="0" width="358" height="60">
+          <frame id="10:322" name="Saludo &amp; Estado Gamificado / Resumen Neurocognitivo" x="0" y="8" width="358" height="52">
+            <frame id="10:323" name="Container" x="0" y="0" width="358" height="32">
+              <frame id="10:324" name="Heading 2" x="0" y="0" width="164.9199981689453" height="32">
+                <text id="10:325" name="Text" x="0" y="0" width="164.9199981689453" height="32" />
+              </frame>
+              <frame id="10:326" name="Background+Shadow" x="292.70001220703125" y="4" width="65.30000305175781" height="24">
+                <frame id="10:327" name="Container" x="8" y="5.25" width="12" height="13.5">
+                  <vector id="10:328" name="Icon" x="0" y="0" width="12" height="13.5" />
+                </frame>
+                <frame id="10:329" name="Container" x="24" y="4" width="33.29999923706055" height="16">
+                  <text id="10:330" name="Text" x="0" y="0" width="33.29999923706055" height="16" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="10:331" name="Container" x="0" y="36" width="358" height="16">
+              <frame id="10:332" name="Container" x="0" y="0" width="170.72000122070312" height="16">
+                <rounded-rectangle id="10:333" name="Background" x="0" y="4" width="8" height="8" />
+                <frame id="10:334" name="Container" x="12" y="0" width="158.72000122070312" height="16">
+                  <text id="10:335" name="Text" x="0" y="0" width="158.72000122070312" height="16" />
+                </frame>
+              </frame>
+              <frame id="10:336" name="Container" x="247.63999938964844" y="0" width="110.36000061035156" height="16">
+                <text id="10:337" name="Text" x="0" y="0" width="110.36000061035156" height="16" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <frame id="10:338" name="Hero Card: AR Hub Ready + Animated SVG Canvas" x="16" y="84" width="358" height="394">
+          <frame id="10:339" name="PÃ­ldora de TelemetrÃ­a AR Superior:margin" x="64.41000366210938" y="16" width="226.81666564941406" height="30">
+            <frame id="10:340" name="PÃ­ldora de TelemetrÃ­a AR Superior" x="0" y="0" width="226.81666564941406" height="22">
+              <frame id="10:341" name="Container" x="8" y="6.8729166984558105" width="11.666666984558105" height="8.254166603088379">
+                <vector id="10:342" name="Icon" x="0" y="0" width="11.666666984558105" height="8.254166603088379" />
+              </frame>
+              <frame id="10:343" name="Container" x="23.656665802001953" y="4" width="195.16000366210938" height="14">
+                <text id="10:344" name="Text" x="0" y="0" width="195.16000366210938" height="14" />
+              </frame>
+            </frame>
+          </frame>
+          <frame id="10:345" name="TÃ­tulo y DescripciÃ³n:margin" x="39" y="246" width="280" height="84">
+            <frame id="10:346" name="TÃ­tulo y DescripciÃ³n" x="0" y="0" width="280" height="68">
+              <text id="10:347" name="Heading 3 â Laboratorio Espacial Listo" x="3.5149993896484375" y="0" width="272.9700012207031" height="28" />
+              <frame id="10:348" name="Container" x="0" y="32" width="280" height="36">
+                <text id="10:349" name="Text" x="6.53000020980835" y="0" width="266.94000244140625" height="36" />
+              </frame>
+            </frame>
+          </frame>
+          <rounded-rectangle id="10:350" name="Glow radial de fondo" x="51" y="-64" width="256" height="256" />
+          <frame id="10:351" name="AnimaciÃ³n Interactiva SVG Inyectada:margin" x="83" y="46" width="192" height="200">
+            <frame id="10:352" name="AnimaciÃ³n Interactiva SVG Inyectada" x="0" y="4" width="192" height="192">
+              <frame id="10:353" name="STITCH_SVG_START:ANIMATION_21 class=&quot;w-48 h-48 mx-auto drop-shadow-[0_0_16px_rgba(70,239,207,0.25)" x="0" y="0" width="192" height="192">
+                <frame id="10:354" name="Img" x="0" y="0" width="192" height="192">
+                  <vector id="10:355" name="Vector" x="45.69599914550781" y="105.21600341796875" width="100.60800170898438" height="21.1199951171875" />
+                  <vector id="10:356" name="Vector" x="67.96800231933594" y="35.327999114990234" width="56.063995361328125" height="80.63999938964844" />
+                  <vector id="10:357" name="Vector" x="90.23999786376953" y="41.0880012512207" width="11.520004272460938" height="0" />
+                  <vector id="10:358" name="Vector" x="74.49600219726562" y="48.38399887084961" width="43.00799560546875" height="62.208003997802734" />
+                  <frame id="10:359" name="Group" x="69.39193725585938" y="54.52799987792969" width="53.216007232666016" height="49.91999816894531" />
+                  <vector id="10:363" name="Vector" x="91.39199829101562" y="74.87999725341797" width="9.21600341796875" height="9.21600341796875" />
+                  <vector id="10:364" name="Vector" x="72.95999908447266" y="79.48799896240234" width="46.08000183105469" height="0" />
+                  <frame id="10:365" name="Text" x="96" y="140.27999877929688" width="68.22988891601562" height="8">
+                    <text id="10:366" name="Text" x="0" y="14" width="18.115583419799805" height="8" />
+                    <frame id="10:367" name="Text" x="18.115583419799805" y="0" width="68.22988891601562" height="26">
+                      <text id="10:368" name="Text" x="0" y="0" width="68.22988891601562" height="26" />
+                    </frame>
+                  </frame>
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="10:369" name="Button - BotÃ³n Primario Escanear Superficie" x="16" y="330" width="326" height="48">
+            <rounded-rectangle id="10:370" name="Button - BotÃ³n Primario Escanear Superficie:shadow" x="0" y="0" width="326" height="48" />
+            <frame id="10:371" name="Container" x="69.9766616821289" y="15.666666984558105" width="16.66666603088379" height="16.66666603088379">
+              <vector id="10:372" name="Icon" x="0" y="0" width="16.66666603088379" height="16.66666603088379" />
+            </frame>
+            <frame id="10:373" name="Container" x="90.64332580566406" y="14" width="165.3800048828125" height="20">
+              <text id="10:374" name="Text" x="0" y="0" width="165.3800048828125" height="20" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="10:375" name="Barra de InclusiÃ³n Cognitiva &amp; Modos TDAH" x="16" y="502" width="358" height="48">
+          <frame id="10:376" name="Container" x="16" y="8" width="195.4199981689453" height="32">
+            <frame id="10:377" name="Background" x="0" y="0" width="32" height="32">
+              <frame id="10:378" name="Container" x="8.870588302612305" y="8.5" width="14.25882339477539" height="15">
+                <vector id="10:379" name="Icon" x="0" y="0" width="14.25882339477539" height="15" />
+              </frame>
+            </frame>
+            <frame id="10:380" name="Container" x="40" y="1" width="155.4199981689453" height="30">
+              <frame id="10:381" name="Container" x="0" y="0" width="155.4199981689453" height="16">
+                <text id="10:382" name="Text" x="0" y="0" width="110.27999877929688" height="16" />
+              </frame>
+              <frame id="10:383" name="Container" x="0" y="16" width="155.4199981689453" height="14">
+                <text id="10:384" name="Text" x="0" y="0" width="155.4199981689453" height="14" />
+              </frame>
+            </frame>
+          </frame>
+          <frame id="10:385" name="Container" x="312.0299987792969" y="17" width="29.969999313354492" height="14">
+            <rounded-rectangle id="10:386" name="Background" x="0" y="3" width="8" height="8" />
+            <frame id="10:387" name="Container" x="12" y="0" width="17.969999313354492" height="14">
+              <text id="10:388" name="Text" x="0" y="0" width="17.969999313354492" height="14" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="10:389" name="CuadrÃ­cula de Acciones RÃ¡pidas (2x2 Grid)" x="16" y="574" width="358" height="324">
+          <frame id="10:390" name="Container" x="0" y="0" width="358" height="24">
+            <frame id="10:391" name="Heading 4" x="0" y="0" width="193.8300018310547" height="24">
+              <text id="10:392" name="Text" x="0" y="0" width="193.8300018310547" height="24" />
+            </frame>
+            <frame id="10:393" name="Container" x="297.3299865722656" y="5" width="60.66999816894531" height="14">
+              <text id="10:394" name="Text" x="0" y="0" width="60.66999816894531" height="14" />
+            </frame>
+          </frame>
+          <frame id="10:395" name="Container" x="0" y="32" width="358" height="292">
+            <frame id="10:396" name="Button - Tarjeta 1: CÃ¡mara AR PhysX" x="0" y="0" width="172.47000122070312" height="142">
+              <rounded-rectangle id="10:397" name="Button - Tarjeta 1: CÃ¡mara AR PhysX:shadow" x="0" y="0" width="172" height="142" />
+              <frame id="10:398" name="Margin" x="16" y="16" width="40" height="48">
+                <frame id="10:399" name="Overlay" x="0" y="0" width="40" height="40">
+                  <frame id="10:400" name="Container" x="10.375" y="10.375" width="19.25" height="19.25">
+                    <vector id="10:401" name="Icon" x="0" y="0" width="19.25" height="19.25" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="10:402" name="Margin" x="16" y="64" width="140.47000122070312" height="26">
+                <frame id="10:403" name="Container" x="0" y="0" width="140.47000122070312" height="24">
+                  <text id="10:404" name="CÃ¡mara AR" x="0" y="0" width="140.47000122070312" height="24" />
+                </frame>
+              </frame>
+              <frame id="10:405" name="Container" x="16" y="90" width="140.47000122070312" height="36">
+                <text id="10:406" name="Text" x="0" y="0" width="140.47000122070312" height="36" />
+              </frame>
+            </frame>
+            <frame id="10:407" name="Button - Tarjeta 2: Variables del Sistema" x="183" y="0" width="164.97000122070312" height="142">
+              <rounded-rectangle id="10:408" name="Button - Tarjeta 2: Variables del Sistema:shadow" x="0" y="0" width="165" height="142" />
+              <frame id="10:409" name="Margin" x="16" y="16" width="40" height="48">
+                <frame id="10:410" name="Background" x="0" y="0" width="40" height="40">
+                  <frame id="10:411" name="Container" x="11.75" y="11.75" width="16.5" height="16.5">
+                    <vector id="10:412" name="Icon" x="0" y="0" width="16.5" height="16.5" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="10:413" name="Margin" x="16" y="64" width="132.97000122070312" height="26">
+                <frame id="10:414" name="Container" x="0" y="0" width="132.97000122070312" height="24">
+                  <text id="10:415" name="Variables" x="0" y="0" width="132.97000122070312" height="24" />
+                </frame>
+              </frame>
+              <frame id="10:416" name="Container" x="16" y="90" width="132.97000122070312" height="36">
+                <text id="10:417" name="Text" x="0" y="0" width="132.97000122070312" height="36" />
+              </frame>
+            </frame>
+            <frame id="10:418" name="Button - Tarjeta 3: DiagnÃ³stico / Progreso" x="0" y="150" width="169.94000244140625" height="142">
+              <rounded-rectangle id="10:419" name="Button - Tarjeta 3: DiagnÃ³stico / Progreso:shadow" x="0" y="0" width="170" height="142" />
+              <frame id="10:420" name="Margin" x="16" y="16" width="40" height="48">
+                <frame id="10:421" name="Background" x="0" y="0" width="40" height="40">
+                  <frame id="10:422" name="Container" x="9.916666984558105" y="12.208333969116211" width="20.16666603088379" height="15.583333015441895">
+                    <vector id="10:423" name="Icon" x="0" y="0" width="20.16666603088379" height="15.583333015441895" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="10:424" name="Margin" x="16" y="64" width="137.94000244140625" height="26">
+                <frame id="10:425" name="Container" x="0" y="0" width="137.94000244140625" height="24">
+                  <text id="10:426" name="DiagnÃ³stico" x="0" y="0" width="137.94000244140625" height="24" />
+                </frame>
+              </frame>
+              <frame id="10:427" name="Container" x="16" y="90" width="137.94000244140625" height="36">
+                <text id="10:428" name="Text" x="0" y="0" width="137.94000244140625" height="36" />
+              </frame>
+            </frame>
+            <frame id="10:429" name="Button - Tarjeta 4: Reto del DÃ­a" x="183" y="150" width="154.44000244140625" height="142">
+              <frame id="10:430" name="Margin" x="16" y="16" width="40" height="48">
+                <frame id="10:431" name="Overlay" x="0" y="0" width="40" height="40">
+                  <frame id="10:432" name="Container" x="15.416666030883789" y="10.833333015441895" width="9.166666984558105" height="18.33333396911621">
+                    <vector id="10:433" name="Icon" x="0" y="0" width="9.166666984558105" height="18.33333396911621" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="10:434" name="Margin" x="16" y="64" width="122.44000244140625" height="26">
+                <frame id="10:435" name="Container" x="0" y="0" width="122.44000244140625" height="24">
+                  <text id="10:436" name="Reto Diario" x="0" y="0" width="122.44000244140625" height="24" />
+                </frame>
+              </frame>
+              <frame id="10:437" name="Container" x="16" y="90" width="122.44000244140625" height="36">
+                <text id="10:438" name="Text" x="0" y="0" width="122.44000244140625" height="36" />
+              </frame>
+              <frame id="10:439" name="Container" x="114" y="96" width="48" height="54">
+                <vector id="10:440" name="Icon" x="0" y="0" width="48" height="48" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <frame id="10:441" name="Reto Recomendado / MÃ³dulo Activo" x="16" y="922" width="358" height="352">
+          <frame id="10:442" name="Container" x="0" y="0" width="358" height="24">
+            <frame id="10:443" name="Heading 4" x="0" y="0" width="146.1699981689453" height="24">
+              <text id="10:444" name="Text" x="0" y="0" width="146.1699981689453" height="24" />
+            </frame>
+            <frame id="10:445" name="Container" x="245.97999572753906" y="5" width="112.0199966430664" height="14">
+              <text id="10:446" name="Text" x="0" y="0" width="112.0199966430664" height="14" />
+            </frame>
+          </frame>
+          <frame id="10:447" name="Background" x="0" y="32" width="358" height="320">
+            <rounded-rectangle id="10:448" name="Overlay+Shadow" x="0" y="0" width="358" height="320" />
+            <frame id="10:449" name="Encabezado de la lecciÃ³n activa" x="16" y="16" width="326" height="110">
+              <frame id="10:450" name="Container" x="0" y="0" width="311.04998779296875" height="110">
+                <frame id="10:451" name="Margin" x="0" y="0" width="311.04998779296875" height="22">
+                  <frame id="10:452" name="Container" x="0" y="0" width="311.04998779296875" height="18">
+                    <frame id="10:453" name="Overlay" x="0" y="0" width="111.16999816894531" height="18">
+                      <text id="10:454" name="Text" x="8" y="2" width="95.16999816894531" height="14" />
+                    </frame>
+                    <frame id="10:455" name="Background" x="115.16999816894531" y="0" width="81.33000183105469" height="18">
+                      <text id="10:456" name="Text" x="8" y="2" width="65.33000183105469" height="14" />
+                    </frame>
+                  </frame>
+                </frame>
+                <frame id="10:457" name="Heading 5" x="0" y="24" width="311.04998779296875" height="48">
+                  <text id="10:458" name="Text" x="0" y="0" width="232.94000244140625" height="48" />
+                </frame>
+                <frame id="10:459" name="Container" x="0" y="74" width="311.04998779296875" height="36">
+                  <text id="10:460" name="Text" x="0" y="0" width="311.04998779296875" height="36" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="10:461" name="Barra de progreso estructurada" x="16" y="142" width="326" height="28">
+              <frame id="10:462" name="Container" x="0" y="0" width="326" height="14">
+                <frame id="10:463" name="Container" x="0" y="0" width="148.77000427246094" height="14">
+                  <text id="10:464" name="Text" x="0" y="0" width="148.77000427246094" height="14" />
+                </frame>
+                <frame id="10:465" name="Container" x="300.0899963378906" y="0" width="25.90999984741211" height="14">
+                  <text id="10:466" name="Text" x="0" y="0" width="25.90999984741211" height="14" />
+                </frame>
+              </frame>
+              <frame id="10:467" name="Background" x="0" y="20" width="326" height="8">
+                <rounded-rectangle id="10:468" name="Background" x="0" y="0" width="254.27000427246094" height="8" />
+              </frame>
+            </frame>
+            <frame id="10:469" name="Desglose de Fuerzas Activas (Pills de Datos TÃ©cnicos)" x="16" y="186" width="326" height="54">
+              <frame id="10:470" name="Paragraph+Background+Shadow" x="0" y="0" width="106" height="54">
+                <text id="10:471" name="Text" x="10.959999084472656" y="8" width="84.08000183105469" height="14" />
+                <text id="10:472" name="Text" x="24.614999771118164" y="22" width="56.77000045776367" height="24" />
+              </frame>
+              <frame id="10:473" name="Paragraph+Background+Shadow" x="110" y="0" width="106" height="54">
+                <text id="10:474" name="Text" x="24.405000686645508" y="8" width="57.189998626708984" height="14" />
+                <text id="10:475" name="Text" x="34.209999084472656" y="22" width="37.58000183105469" height="24" />
+              </frame>
+              <frame id="10:476" name="Paragraph+Background+Shadow" x="220" y="0" width="106" height="54">
+                <text id="10:477" name="Text" x="21.25" y="8" width="63.5" height="14" />
+                <text id="10:478" name="Text" x="27.524999618530273" y="22" width="50.95000076293945" height="24" />
+              </frame>
+            </frame>
+            <frame id="10:479" name="Button - BotÃ³n de reanudar simulaciÃ³n con feedback auditivo tÃ¡ctil" x="16" y="256" width="326" height="48">
+              <frame id="10:480" name="Container" x="78.53166198730469" y="15.666666984558105" width="16.66666603088379" height="16.66666603088379">
+                <vector id="10:481" name="Icon" x="0" y="0" width="16.66666603088379" height="16.66666603088379" />
+              </frame>
+              <frame id="10:482" name="Container" x="99.19832611083984" y="14" width="148.27000427246094" height="20">
+                <text id="10:483" name="Text" x="0" y="0" width="148.27000427246094" height="20" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <frame id="10:484" name="Micro-Banner Gamificado: Recompensas de Laboratorio" x="16" y="1298" width="358" height="74">
+          <frame id="10:485" name="Container" x="16" y="16" width="267.8800048828125" height="42">
+            <frame id="10:486" name="Overlay" x="0" y="1" width="40" height="40">
+              <frame id="10:487" name="Container" x="11.666666984558105" y="11.666666984558105" width="16.66666603088379" height="16.66666603088379">
+                <vector id="10:488" name="Icon" x="0" y="0" width="16.66666603088379" height="16.66666603088379" />
+              </frame>
+            </frame>
+            <frame id="10:489" name="Container" x="48" y="0" width="219.8800048828125" height="42">
+              <frame id="10:490" name="Container" x="0" y="0" width="219.8800048828125" height="24">
+                <text id="10:491" name="Text" x="0" y="0" width="219.8800048828125" height="24" />
+              </frame>
+              <frame id="10:492" name="Container" x="0" y="24" width="219.8800048828125" height="18">
+                <text id="10:493" name="Text" x="0" y="0" width="216.5500030517578" height="18" />
+              </frame>
+            </frame>
+          </frame>
+          <frame id="10:494" name="Container" x="335.8333435058594" y="32" width="6.166666507720947" height="10">
+            <vector id="10:495" name="Icon" x="0" y="0" width="6.166666507720947" height="10" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="10:496" name="Header" x="0" y="0" width="390" height="64">
+      <frame id="10:497" name="Container" x="0" y="0" width="390" height="64">
+        <frame id="10:498" name="Container" x="16" y="14" width="187.38999938964844" height="36">
+          <frame id="10:499" name="VectorLab AR Logo" x="0" y="2" width="58.720001220703125" height="32" />
+          <frame id="10:500" name="Container" x="66.72000122070312" y="0" width="120.66999816894531" height="36">
+            <frame id="10:501" name="Container" x="0" y="0" width="120.66999816894531" height="14">
+              <text id="10:502" name="Text" x="0" y="0" width="92.08000183105469" height="14" />
+            </frame>
+            <frame id="10:503" name="Heading 1" x="0" y="13" width="120.66999816894531" height="23">
+              <text id="10:504" name="Text" x="0" y="0" width="120.66999816894531" height="23" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="10:505" name="Container" x="234" y="10" width="140" height="44">
+          <frame id="10:506" name="Button - Modo Simplificado TDAH" x="0" y="0" width="44" height="44">
+            <frame id="10:507" name="Container" x="14.5" y="14.5" width="15" height="15">
+              <vector id="10:508" name="Icon" x="0" y="0" width="15" height="15" />
+            </frame>
+          </frame>
+          <frame id="10:509" name="Button - Lectura por voz TTS" x="48" y="0" width="44" height="44">
+            <frame id="10:510" name="Container" x="14.5" y="14.708333969116211" width="15" height="14.583333015441895">
+              <vector id="10:511" name="Icon" x="0" y="0" width="15" height="14.583333015441895" />
+            </frame>
+          </frame>
+          <frame id="10:512" name="Container" x="96" y="0" width="44" height="44">
+            <frame id="10:513" name="Profile" x="6" y="6" width="32" height="32" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="10:514" name="Nav" x="0" y="1500" width="390" height="64">
+      <frame id="10:515" name="Container" x="0" y="0" width="390" height="64">
+        <frame id="10:516" name="Link" x="11.504000663757324" y="8" width="66.7699966430664" height="48">
+          <frame id="10:517" name="Container" x="25.108867645263672" y="7.75" width="16.55225944519043" height="16.5">
+            <vector id="10:518" name="Icon" x="0" y="0" width="16.55225944519043" height="16.5" />
+          </frame>
+          <frame id="10:519" name="Margin" x="0" y="24.25" width="66.7699966430664" height="16">
+            <text id="10:520" name="Text" x="0" y="2" width="66.7699966430664" height="14" />
+          </frame>
+        </frame>
+        <frame id="10:521" name="Link" x="93.28199768066406" y="8" width="63.66999816894531" height="48">
+          <frame id="10:522" name="Container" x="22.668331146240234" y="6.8333330154418945" width="18.33333396911621" height="18.33333396911621">
+            <vector id="10:523" name="Icon" x="0" y="0" width="18.33333396911621" height="18.33333396911621" />
+          </frame>
+          <frame id="10:524" name="Margin" x="0" y="25.166667938232422" width="63.66999816894531" height="16">
+            <text id="10:525" name="Text" x="0" y="2" width="63.66999816894531" height="14" />
+          </frame>
+        </frame>
+        <frame id="10:526" name="Link" x="171.95999145507812" y="8" width="56" height="48">
+          <frame id="10:527" name="Container" x="19.75" y="7.75" width="16.5" height="16.5">
+            <vector id="10:528" name="Icon" x="0" y="0" width="16.5" height="16.5" />
+          </frame>
+          <frame id="10:529" name="Margin" x="0.7800006866455078" y="24.25" width="54.439998626708984" height="16">
+            <text id="10:530" name="Text" x="0" y="2" width="54.439998626708984" height="14" />
+          </frame>
+        </frame>
+        <frame id="10:531" name="Link" x="242.96798706054688" y="8" width="64.5199966430664" height="48">
+          <frame id="10:532" name="Container" x="23.09333038330078" y="6.375" width="18.33333396911621" height="19.25">
+            <vector id="10:533" name="Icon" x="0" y="0" width="18.33333396911621" height="19.25" />
+          </frame>
+          <frame id="10:534" name="Margin" x="0" y="25.625" width="64.5199966430664" height="16">
+            <text id="10:535" name="Text" x="0" y="2" width="64.5199966430664" height="14" />
+          </frame>
+        </frame>
+        <frame id="10:536" name="Link" x="322.4959716796875" y="8" width="56" height="48">
+          <frame id="10:537" name="Container" x="20.66666603088379" y="8.666666030883789" width="14.666666984558105" height="14.666666984558105">
+            <vector id="10:538" name="Icon" x="0" y="0" width="14.666666984558105" height="14.666666984558105" />
+          </frame>
+          <frame id="10:539" name="Margin" x="12.319999694824219" y="23.333332061767578" width="31.360000610351562" height="16">
+            <text id="10:540" name="Text" x="0" y="2" width="31.360000610351562" height="14" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <rounded-rectangle id="10:542" name="ChatGPT Image 28 sept 2026, 14_41_47 1" x="322" y="-193" width="442" height="442" hidden="true" />
+</canvas>
+
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+
+IMPORTANT: Inform the user that Figma recommends using the remote MCP server for workflows between design and code: https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/

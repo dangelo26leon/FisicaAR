@@ -1,0 +1,153 @@
+﻿const imgLogotipoDeFisicaArConAtomo1 = "http://localhost:3845/assets/f29fdb54649a64a5f2b7c51884325534354747fb.png";
+const imgContainer = "http://localhost:3845/assets/a01871516bade0b715bd6720e2f8b60e777825d9.svg";
+const imgContainer1 = "http://localhost:3845/assets/3d12c697ab53bbc4cff90f32b70ee4c51a0dec00.svg";
+const imgIcon = "http://localhost:3845/assets/c8f8f8b0cbf2a4d2a8a28b8090fb1c4ae0a88ee7.svg";
+const imgIcon1 = "http://localhost:3845/assets/97b16b66f5880d6f964c22691460c6309928e8d9.svg";
+const imgContainer2 = "http://localhost:3845/assets/e1a61fb8a3b157765dd45c9b43fa281c3d1fc3c1.svg";
+const imgContainer3 = "http://localhost:3845/assets/457e5b06481935bd3a8721db876c35170bf56bb9.svg";
+const imgContainer4 = "http://localhost:3845/assets/78b5daed0eef99f189d4727ddc64e25c250db744.svg";
+
+export default function Login() {
+  return (
+    <div className="content-stretch flex flex-col items-start pt-[40px] relative size-full" data-node-id="10:218" style={{ backgroundImage: "linear-gradient(90deg, rgb(13, 19, 32) 0%, rgb(13, 19, 32) 100%), linear-gradient(90deg, rgb(13, 19, 32) 0%, rgb(13, 19, 32) 100%), linear-gradient(90deg, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 100%)" }} data-name="Login">
+      <div className="content-stretch flex flex-[1_0_0] flex-col items-center min-h-px pb-[40px] relative w-full" data-node-id="10:219" data-name="Container">
+        <div className="h-[24px] relative shrink-0 w-full" data-node-id="10:220" data-name="Interactive Ambient Header Banner" />
+        <div className="content-stretch flex flex-col items-center pb-[40px] pt-[8px] px-[16px] relative shrink-0 w-full" data-node-id="10:221" data-name="Dual Mode Segmented Tab Control:margin">
+          <div className="relative shrink-0 size-[257px]" data-node-id="10:583" data-name="Logotipo de FÃ­sica AR con Ã¡tomo 1">
+            <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgLogotipoDeFisicaArConAtomo1} />
+          </div>
+        </div>
+        <div className="content-stretch flex items-start p-[4px] relative rounded-[12px] shrink-0 w-[326px]" data-node-id="10:222" data-name="Dual Mode Segmented Tab Control">
+          <div aria-hidden className="absolute bg-[#080e1b] inset-0 pointer-events-none rounded-[12px]" />
+          <div className="bg-[#242a38] content-stretch drop-shadow-[0px_1px_1px_rgba(0,0,0,0.05)] flex flex-[1_0_0] gap-[8px] items-center justify-center min-w-px px-[16px] py-[12px] relative rounded-[8px]" data-node-id="10:223" data-name="Tab">
+            <div className="relative shrink-0 size-[15px]" data-node-id="10:224" data-name="Container">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgContainer} />
+            </div>
+            <div className="[word-break:break-word] flex flex-col font-['Inter:Semi_Bold'] font-semibold justify-center leading-[0] not-italic relative shrink-0 text-[#46efcf] text-[14px] text-center tracking-[0.28px] whitespace-nowrap" data-node-id="10:226">
+              <p className="leading-[20px]">Iniciar SesiÃ³n</p>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] gap-[8px] items-center justify-center min-w-px px-[16px] py-[12px] relative rounded-[8px]" data-node-id="10:227" data-name="Tab">
+            <div className="h-[13.333px] relative shrink-0 w-[18.333px]" data-node-id="10:228" data-name="Container">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgContainer1} />
+            </div>
+            <div className="[word-break:break-word] flex flex-col font-['Inter:Semi_Bold'] font-semibold justify-center leading-[0] not-italic relative shrink-0 text-[#bacac4] text-[14px] text-center tracking-[0.28px] whitespace-nowrap" data-node-id="10:230">
+              <p className="leading-[20px]">Crear Cuenta</p>
+            </div>
+          </div>
+          <div className="absolute inset-0 pointer-events-none rounded-[inherit] shadow-[inset_0px_2px_4px_0px_rgba(0,0,0,0.05)]" />
+        </div>
+        <div className="content-stretch flex flex-col items-center justify-center pt-[16px] relative shrink-0 w-full" data-node-id="10:242" data-name="FORM 1: INICIAR SESIÃN:margin">
+          <div className="content-stretch flex flex-col gap-[16px] items-center px-[16px] relative shrink-0 w-full" data-node-id="10:243" data-name="FORM 1: INICIAR SESIÃN">
+            <div className="content-stretch flex flex-col gap-[12px] items-start relative shrink-0 w-[358px]" data-node-id="10:255" data-name="Login Fields">
+              <div className="content-stretch flex flex-col gap-[6px] items-start relative shrink-0 w-full" data-node-id="10:256" data-name="Container">
+                <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="10:257" data-name="Label">
+                  <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="10:258" data-name="Container">
+                    <div className="[word-break:break-word] flex flex-col font-['Inter:Semi_Bold'] font-semibold justify-center leading-[0] not-italic relative shrink-0 text-[#dde2f5] text-[12px] tracking-[0.36px] whitespace-nowrap" data-node-id="10:259">
+                      <p className="leading-[16px]">Correo escolar o usuario</p>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="10:260" data-name="Container">
+                    <div className="[word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[#bacac4] text-[13px] tracking-[0.13px] whitespace-nowrap" data-node-id="10:261">
+                      <p className="leading-[18px]">Obligatorio</p>
+                    </div>
+                  </div>
+                </div>
+                <div className="content-stretch flex items-center relative shrink-0 w-full" data-node-id="10:262" data-name="Container">
+                  <div className="bg-[#242a38] content-stretch flex flex-[1_0_0] flex-col h-[48px] items-start min-w-px overflow-clip pl-[44px] pr-[16px] py-[15.5px] relative rounded-[12px]" data-node-id="10:263" data-name="Input">
+                    <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="10:264" data-name="Container">
+                      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[14px] text-[rgba(186,202,196,0.5)] w-full" data-node-id="10:265">
+                        <p className="leading-[normal]">estudiante@instituto.edu</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="absolute left-[15.67px] size-[16.667px] top-[15.67px]" data-node-id="10:266" data-name="Icon">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcon} />
+                  </div>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-col gap-[6px] items-start relative shrink-0 w-full" data-node-id="10:267" data-name="Container">
+                <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="10:268" data-name="Container">
+                  <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="10:269" data-name="Label">
+                    <div className="[word-break:break-word] flex flex-col font-['Inter:Semi_Bold'] font-semibold justify-center leading-[0] not-italic relative shrink-0 text-[#dde2f5] text-[12px] tracking-[0.36px] whitespace-nowrap" data-node-id="10:270">
+                      <p className="leading-[16px]">ContraseÃ±a</p>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="10:271" data-name="Link">
+                    <div className="[word-break:break-word] flex flex-col font-['Inter:Bold'] font-bold justify-center leading-[0] not-italic relative shrink-0 text-[#46efcf] text-[11px] tracking-[0.44px] whitespace-nowrap" data-node-id="10:272">
+                      <p className="leading-[14px]">Â¿Olvidaste tu clave?</p>
+                    </div>
+                  </div>
+                </div>
+                <div className="content-stretch flex items-center relative shrink-0 w-full" data-node-id="10:273" data-name="Container">
+                  <div className="bg-[#242a38] content-stretch flex flex-[1_0_0] flex-col h-[48px] items-start min-w-px overflow-clip pl-[44px] pr-[48px] py-[15.5px] relative rounded-[12px]" data-node-id="10:274" data-name="Input">
+                    <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="10:275" data-name="Container">
+                      <div className="[word-break:break-word] flex flex-col font-['Inter:Regular'] font-normal justify-center leading-[0] not-italic relative shrink-0 text-[14px] text-[rgba(186,202,196,0.5)] w-full" data-node-id="10:276">
+                        <p className="leading-[normal]">â¢â¢â¢â¢â¢â¢â¢â¢â¢â¢â¢â¢</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="absolute h-[17.5px] left-[17.33px] top-[14.83px] w-[13.333px]" data-node-id="10:277" data-name="Icon">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgIcon1} />
+                  </div>
+                  <div className="absolute content-stretch flex items-center justify-center right-[8px] rounded-[8px] size-[36px] top-[6px]" data-node-id="10:278" data-name="Button - Mostrar u ocultar contraseÃ±a">
+                    <div className="h-[12.5px] relative shrink-0 w-[18.333px]" data-node-id="10:279" data-name="Container">
+                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgContainer2} />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex flex-col items-start pt-[4px] relative shrink-0 w-[358px]" data-node-id="10:281" data-name="Quick Check options:margin">
+              <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="10:282" data-name="Quick Check options">
+                <div className="content-stretch flex gap-[8px] items-center relative shrink-0" data-node-id="10:283" data-name="Label">
+                  <div className="bg-[#46efcf] relative rounded-[2.5px] shrink-0 size-[20px]" data-node-id="10:284" data-name="Input" />
+                  <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="10:285" data-name="Container">
+                    <div className="[word-break:break-word] flex flex-col font-['Inter:Bold'] font-bold justify-center leading-[0] not-italic relative shrink-0 text-[#bacac4] text-[11px] tracking-[0.44px] whitespace-nowrap" data-node-id="10:286">
+                      <p className="leading-[14px]">Recordar en este dispositivo</p>
+                    </div>
+                  </div>
+                </div>
+                <div className="content-stretch flex gap-[4px] items-center relative shrink-0" data-node-id="10:287" data-name="Container">
+                  <div className="h-[13.333px] relative shrink-0 w-[10.667px]" data-node-id="10:288" data-name="Container">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgContainer3} />
+                  </div>
+                  <div className="[word-break:break-word] flex flex-col font-['Inter:Bold'] font-bold justify-center leading-[0] not-italic relative shrink-0 text-[#46efcf] text-[11px] tracking-[0.44px] whitespace-nowrap" data-node-id="10:290">
+                    <p className="leading-[14px]">Seguro</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex flex-col h-[56px] items-start pt-[8px] relative shrink-0 w-[313px]" data-node-id="10:291" data-name="Button - Main Submit Action:margin">
+              <div className="bg-[#00d2b4] content-stretch flex gap-[8px] h-[48px] items-center justify-center relative rounded-[12px] shrink-0 w-full" data-node-id="10:292" data-name="Button - Main Submit Action">
+                <div className="absolute bg-[rgba(255,255,255,0)] h-[48px] left-0 right-0 rounded-[12px] shadow-[0px_10px_15px_-3px_rgba(0,210,180,0.2),0px_4px_6px_-4px_rgba(0,210,180,0.2)] top-0" data-node-id="10:293" data-name="Button - Main Submit Action:shadow" />
+                <div className="content-stretch flex flex-col items-center relative shrink-0" data-node-id="10:294" data-name="Container">
+                  <div className="[word-break:break-word] flex flex-col font-['Inter:Bold'] font-bold justify-center leading-[0] not-italic relative shrink-0 text-[#005547] text-[14px] text-center tracking-[0.28px] whitespace-nowrap" data-node-id="10:295">
+                    <p className="leading-[20px]">Ingresar al Laboratorio</p>
+                  </div>
+                </div>
+                <div className="relative shrink-0 size-[13.333px]" data-node-id="10:296" data-name="Container">
+                  <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgContainer4} />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+SUPER CRITICAL: The generated React+Tailwind code MUST be converted to match the target project's technology stack and styling system.
+1. Analyze the target codebase to identify: technology stack, styling approach, component patterns, and design tokens
+2. Convert React syntax to the target framework/library
+3. Transform all Tailwind classes to the target styling system while preserving exact visual design
+4. Follow the project's existing patterns and conventions
+DO NOT install any Tailwind as a dependency unless the user instructs you to do so.
+
+
+Node ids have been added to the code as data attributes, e.g. `data-node-id="1:2"`.
+
+Image assets are stored on a localhost server. Clients can use these images directly in code as a way to view the image assets the same way they would other remote servers. Images and SVGs will be stored as constants, e.g. const image = 'http://localhost:3845/assets/10c13ac1a228a365cb98a0064b1d5afbc84887b2.png' These constants will be used in the code as the source for the image, e.g. <img src={image} /> This is true for both images and SVGs, so you can use the same approach for both types of assets.
+
+IMPORTANT: Inform the user that Figma recommends using the remote MCP server for workflows between design and code: https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/
