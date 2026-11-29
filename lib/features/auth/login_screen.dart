@@ -4,14 +4,8 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/theme/app_theme.dart';
 
-/// Pantalla de Login — réplica del frame "Login" de Figma (node 10:218).
-///
-/// Estructura (390 × 852 en el diseño):
-///   · Logo Física AR (257 × 257)
-///   · Segmento Iniciar Sesión / Crear Cuenta (326 × 52)
-///   · Correo escolar o usuario  +  Contraseña
-///   · Recordar en este dispositivo  ·  Seguro
-///   · Botón "Ingresar al Laboratorio"
+/// Pantalla de Login y Registro — réplica de los frames "Login" (10:218)
+/// y "Register" (45:2) de Figma.
 class LoginScreen extends ConsumerStatefulWidget {
   const LoginScreen({super.key});
 
@@ -20,17 +14,22 @@ class LoginScreen extends ConsumerStatefulWidget {
 }
 
 class _LoginScreenState extends ConsumerState<LoginScreen> {
+  final _name = TextEditingController();
   final _email = TextEditingController();
   final _password = TextEditingController();
+  final _confirm = TextEditingController();
 
   int _tab = 0; // 0 = Iniciar Sesión, 1 = Crear Cuenta
   bool _obscurePassword = true;
+  bool _obscureConfirm = true;
   bool _remember = true;
 
   @override
   void dispose() {
+    _name.dispose();
     _email.dispose();
     _password.dispose();
+    _confirm.dispose();
     super.dispose();
   }
 
@@ -58,19 +57,30 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
 
   void _submit() {
     if (_tab == 1) {
-      _toast(
-        'El registro llegará en la próxima actualización',
-        icon: Icons.info_outline,
-      );
+      final name = _name.text.trim();
+      final email = _email.text.trim();
+      final password = _password.text;
+      final confirm = _confirm.text;
+      if (name.isEmpty || email.isEmpty || password.isEmpty || confirm.isEmpty) {
+        _toast('Completa todos los campos', icon: Icons.error_outline);
+        return;
+      }
+      if (password != confirm) {
+        _toast('Las contraseñas no coinciden', icon: Icons.error_outline);
+        return;
+      }
+      if (password.length < 8) {
+        _toast('La contraseña debe tener al menos 8 caracteres',
+            icon: Icons.error_outline);
+        return;
+      }
+      _toast('Cuenta creada. Bienvenido a VectorLab AR');
       return;
     }
     final email = _email.text.trim();
     final password = _password.text;
     if (email.isEmpty || password.isEmpty) {
-      _toast(
-        'Completa tu correo y contraseña',
-        icon: Icons.error_outline,
-      );
+      _toast('Completa tu correo y contraseña', icon: Icons.error_outline);
       return;
     }
     _toast('Bienvenido a VectorLab AR');
@@ -78,6 +88,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final isRegister = _tab == 1;
     return Scaffold(
       backgroundColor: AppColors.surface,
       body: SafeArea(
@@ -89,134 +100,69 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   children: [
-                    // 40 px de padding superior del frame + 24 px del banner
-                    // ambiental "Interactive Ambient Header".
-                    const SizedBox(height: 64),
-                    // --- Logo -------------------------------------------------
-                    Padding(
-                      padding: const EdgeInsets.fromLTRB(16, 8, 16, 40),
-                      child: Image.asset(
-                        'assets/images/login/logo_fisica_ar.png',
-                        width: 257,
-                        height: 257,
-                        fit: BoxFit.contain,
+                    // --- Logo + banner ---------------------------------------
+                    if (isRegister) ...[
+                      const SizedBox(height: 56), // 24 + 24 + 8
+                      Padding(
+                        padding: const EdgeInsets.fromLTRB(16, 0, 16, 24),
+                        child: Image.asset(
+                          'assets/images/login/logo_fisica_ar.png',
+                          width: 210,
+                          height: 210,
+                          fit: BoxFit.contain,
+                        ),
                       ),
-                    ),
+                    ] else ...[
+                      const SizedBox(height: 64), // 40 + 24
+                      Padding(
+                        padding: const EdgeInsets.fromLTRB(16, 8, 16, 40),
+                        child: Image.asset(
+                          'assets/images/login/logo_fisica_ar.png',
+                          width: 257,
+                          height: 257,
+                          fit: BoxFit.contain,
+                        ),
+                      ),
+                    ],
                     // --- Tabs ------------------------------------------------
-                    _SegmentedTabs(
-                      tab: _tab,
-                      onChanged: (i) => setState(() => _tab = i),
-                    ),
+                    _SegmentedTabs(tab: _tab, onChanged: (i) => setState(() => _tab = i)),
                     const SizedBox(height: 16),
                     // --- Formulario ------------------------------------------
-                    Padding(
-                      padding: const EdgeInsets.symmetric(horizontal: 16),
-                      child: Column(
-                        spacing: 12,
-                        children: [
-                          Column(
-                            spacing: 6,
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              _FieldLabel(
-                                label: 'Correo escolar o usuario',
-                                trailing: Text(
-                                  'Obligatorio',
-                                  style: AppText.bodySm(
-                                    color: AppColors.onSurfaceVariant,
-                                  ),
-                                ),
-                              ),
-                              _InputBox(
-                                controller: _email,
-                                hint: 'estudiante@instituto.edu',
-                                icon: 'assets/images/login/icon_user.svg',
-                                keyboardType: TextInputType.emailAddress,
-                                textInputAction: TextInputAction.next,
-                              ),
-                            ],
-                          ),
-                          Column(
-                            spacing: 6,
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              _FieldLabel(
-                                label: 'Contraseña',
-                                trailing: GestureDetector(
-                                  onTap: () => _toast(
-                                    'Recuperación de clave próximamente',
-                                    icon: Icons.lock_reset,
-                                  ),
-                                  child: Text(
-                                    '¿Olvidaste tu clave?',
-                                    style: AppText.labelSm(
-                                      color: AppColors.primary,
-                                    ),
-                                  ),
-                                ),
-                              ),
-                              _InputBox(
-                                controller: _password,
-                                hint: '••••••••••••',
-                                icon: 'assets/images/login/icon_lock.svg',
-                                iconLeft: 17.33,
-                                iconWidth: 13.33,
-                                obscure: _obscurePassword,
-                                textInputAction: TextInputAction.done,
-                                onSubmitted: (_) => _submit(),
-                                trailing: _IconSquareButton(
-                                  asset: 'assets/images/login/icon_eye.svg',
-                                  size: const Size(18.33, 12.5),
-                                  onTap: () => setState(
-                                    () => _obscurePassword = !_obscurePassword,
-                                  ),
-                                ),
-                              ),
-                            ],
-                          ),
-                        ],
+                    if (isRegister) _RegisterForm(
+                      name: _name,
+                      email: _email,
+                      password: _password,
+                      confirm: _confirm,
+                      obscurePassword: _obscurePassword,
+                      obscureConfirm: _obscureConfirm,
+                      onTogglePassword: () =>
+                          setState(() => _obscurePassword = !_obscurePassword),
+                      onToggleConfirm: () =>
+                          setState(() => _obscureConfirm = !_obscureConfirm),
+                      onForgot: () => _toast(
+                        'Recuperación de clave próximamente',
+                        icon: Icons.lock_reset,
+                      ),
+                    ) else _LoginForm(
+                      email: _email,
+                      password: _password,
+                      obscurePassword: _obscurePassword,
+                      remember: _remember,
+                      onTogglePassword: () =>
+                          setState(() => _obscurePassword = !_obscurePassword),
+                      onToggleRemember: () =>
+                          setState(() => _remember = !_remember),
+                      onForgot: () => _toast(
+                        'Recuperación de clave próximamente',
+                        icon: Icons.lock_reset,
                       ),
                     ),
                     const SizedBox(height: 16),
-                    // --- Recordar / Seguro -----------------------------------
-                    Padding(
-                      padding: const EdgeInsets.fromLTRB(16, 4, 16, 0),
-                      child: Row(
-                        children: [
-                          _CheckSquare(
-                            checked: _remember,
-                            onTap: () =>
-                                setState(() => _remember = !_remember),
-                          ),
-                          const SizedBox(width: 8),
-                          Text(
-                            'Recordar en este dispositivo',
-                            style: AppText.labelSm(
-                              color: AppColors.onSurfaceVariant,
-                            ),
-                          ),
-                          const Spacer(),
-                          SvgPicture.asset(
-                            'assets/images/login/icon_shield.svg',
-                            width: 10.67,
-                            height: 13.33,
-                          ),
-                          const SizedBox(width: 4),
-                          Text(
-                            'Seguro',
-                            style: AppText.labelSm(color: AppColors.primary),
-                          ),
-                        ],
-                      ),
-                    ),
-                    const SizedBox(height: 24),
                     // --- Botón principal -------------------------------------
                     SizedBox(
                       width: 313,
                       child: _PrimaryButton(
-                        label: _tab == 0
-                            ? 'Ingresar al Laboratorio'
-                            : 'Crear Cuenta',
+                        label: isRegister ? 'Crear cuenta' : 'Ingresar al Laboratorio',
                         onPressed: _submit,
                       ),
                     ),
@@ -232,9 +178,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
   }
 }
 
-// ---------------------------------------------------------------------------
-// Tabs segmentadas
-// ---------------------------------------------------------------------------
+// --------------------------------------------------------------------------- Tabs
 
 class _SegmentedTabs extends StatelessWidget {
   const _SegmentedTabs({required this.tab, required this.onChanged});
@@ -344,9 +288,245 @@ class _Tab extends StatelessWidget {
   }
 }
 
-// ---------------------------------------------------------------------------
-// Campos
-// ---------------------------------------------------------------------------
+// --------------------------------------------------------------------------- Login form
+
+class _LoginForm extends StatelessWidget {
+  const _LoginForm({
+    required this.email,
+    required this.password,
+    required this.obscurePassword,
+    required this.remember,
+    required this.onTogglePassword,
+    required this.onToggleRemember,
+    required this.onForgot,
+  });
+
+  final TextEditingController email;
+  final TextEditingController password;
+  final bool obscurePassword;
+  final bool remember;
+  final VoidCallback onTogglePassword;
+  final VoidCallback onToggleRemember;
+  final VoidCallback onForgot;
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 16),
+      child: Column(
+        spacing: 12,
+        children: [
+          Column(
+            spacing: 6,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              _FieldLabel(
+                label: 'Correo escolar o usuario',
+                trailing: Text(
+                  'Obligatorio',
+                  style: AppText.bodySm(color: AppColors.onSurfaceVariant),
+                ),
+              ),
+              _InputBox(
+                controller: email,
+                hint: 'estudiante@instituto.edu',
+                icon: 'assets/images/login/icon_user.svg',
+                keyboardType: TextInputType.emailAddress,
+                textInputAction: TextInputAction.next,
+              ),
+            ],
+          ),
+          Column(
+            spacing: 6,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              _FieldLabel(
+                label: 'Contraseña',
+                trailing: GestureDetector(
+                  onTap: onForgot,
+                  child: Text(
+                    '¿Olvidaste tu clave?',
+                    style: AppText.labelSm(color: AppColors.primary),
+                  ),
+                ),
+              ),
+              _InputBox(
+                controller: password,
+                hint: '••••••••••••',
+                icon: 'assets/images/login/icon_lock.svg',
+                iconLeft: 17.33,
+                iconWidth: 13.33,
+                obscure: obscurePassword,
+                textInputAction: TextInputAction.done,
+                trailing: _IconSquareButton(
+                  asset: 'assets/images/login/icon_eye.svg',
+                  size: const Size(18.33, 12.5),
+                  onTap: onTogglePassword,
+                ),
+              ),
+            ],
+          ),
+          // Quick check options
+          Padding(
+            padding: const EdgeInsets.fromLTRB(0, 4, 0, 0),
+            child: Row(
+              children: [
+                _CheckSquare(checked: remember, onTap: onToggleRemember),
+                const SizedBox(width: 8),
+                Text(
+                  'Recordar en este dispositivo',
+                  style: AppText.labelSm(color: AppColors.onSurfaceVariant),
+                ),
+                const Spacer(),
+                SvgPicture.asset(
+                  'assets/images/login/icon_shield.svg',
+                  width: 10.67,
+                  height: 13.33,
+                ),
+                const SizedBox(width: 4),
+                Text(
+                  'Seguro',
+                  style: AppText.labelSm(color: AppColors.primary),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+// --------------------------------------------------------------------------- Register form
+
+class _RegisterForm extends StatelessWidget {
+  const _RegisterForm({
+    required this.name,
+    required this.email,
+    required this.password,
+    required this.confirm,
+    required this.obscurePassword,
+    required this.obscureConfirm,
+    required this.onTogglePassword,
+    required this.onToggleConfirm,
+    required this.onForgot,
+  });
+
+  final TextEditingController name;
+  final TextEditingController email;
+  final TextEditingController password;
+  final TextEditingController confirm;
+  final bool obscurePassword;
+  final bool obscureConfirm;
+  final VoidCallback onTogglePassword;
+  final VoidCallback onToggleConfirm;
+  final VoidCallback onForgot;
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 16),
+      child: Column(
+        spacing: 12,
+        children: [
+          // Nombre completo
+          Column(
+            spacing: 6,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              _FieldLabel(
+                label: 'Nombre Completo',
+                trailing: Text(
+                  'Obligatorio',
+                  style: AppText.bodySm(color: AppColors.onSurfaceVariant),
+                ),
+              ),
+              _InputBox(
+                controller: name,
+                hint: 'Tu nombre completo',
+                icon: 'assets/images/login/icon_name.svg',
+                iconLeft: 15.67,
+                iconWidth: 18.33,
+                textInputAction: TextInputAction.next,
+              ),
+            ],
+          ),
+          // Correo
+          Column(
+            spacing: 6,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              _FieldLabel(
+                label: 'Correo escolar o institucional',
+                trailing: Text(
+                  'Obligatorio',
+                  style: AppText.bodySm(color: AppColors.onSurfaceVariant),
+                ),
+              ),
+              _InputBox(
+                controller: email,
+                hint: 'estudiante@instituto.edu',
+                icon: 'assets/images/login/icon_user.svg',
+                keyboardType: TextInputType.emailAddress,
+                textInputAction: TextInputAction.next,
+              ),
+            ],
+          ),
+          // Contraseña segura
+          Column(
+            spacing: 6,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              _FieldLabel(
+                label: 'Contraseña segura',
+              ),
+              _InputBox(
+                controller: password,
+                hint: 'Mínimo 8 caracteres',
+                icon: 'assets/images/login/icon_lock.svg',
+                iconLeft: 17.33,
+                iconWidth: 13.33,
+                obscure: obscurePassword,
+                textInputAction: TextInputAction.next,
+                trailing: _IconSquareButton(
+                  asset: 'assets/images/login/icon_eye.svg',
+                  size: const Size(18.33, 12.5),
+                  onTap: onTogglePassword,
+                ),
+              ),
+            ],
+          ),
+          // Confirmar contraseña
+          Column(
+            spacing: 6,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              _FieldLabel(
+                label: 'Confirmar contraseña segura',
+              ),
+              _InputBox(
+                controller: confirm,
+                hint: 'Repite tu contraseña',
+                icon: 'assets/images/login/icon_lock.svg',
+                iconLeft: 17.33,
+                iconWidth: 13.33,
+                obscure: obscureConfirm,
+                textInputAction: TextInputAction.done,
+                trailing: _IconSquareButton(
+                  asset: 'assets/images/login/icon_eye.svg',
+                  size: const Size(18.33, 12.5),
+                  onTap: onToggleConfirm,
+                ),
+              ),
+            ],
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+// --------------------------------------------------------------------------- Shared widgets
 
 class _FieldLabel extends StatelessWidget {
   const _FieldLabel({required this.label, this.trailing});
@@ -359,10 +539,7 @@ class _FieldLabel extends StatelessWidget {
     return Row(
       mainAxisAlignment: MainAxisAlignment.spaceBetween,
       children: [
-        Text(
-          label,
-          style: AppText.labelMd(color: AppColors.onSurface),
-        ),
+        Text(label, style: AppText.labelMd(color: AppColors.onSurface)),
         ?trailing,
       ],
     );
@@ -377,7 +554,6 @@ class _InputBox extends StatelessWidget {
     this.obscure = false,
     this.keyboardType,
     this.textInputAction,
-    this.onSubmitted,
     this.trailing,
     this.iconLeft = 15.67,
     this.iconWidth = 16.67,
@@ -389,7 +565,6 @@ class _InputBox extends StatelessWidget {
   final bool obscure;
   final TextInputType? keyboardType;
   final TextInputAction? textInputAction;
-  final ValueChanged<String>? onSubmitted;
   final Widget? trailing;
   final double iconLeft;
   final double iconWidth;
@@ -413,7 +588,6 @@ class _InputBox extends StatelessWidget {
               obscureText: obscure,
               keyboardType: keyboardType,
               textInputAction: textInputAction,
-              onSubmitted: onSubmitted,
               cursorColor: AppColors.primary,
               style: AppText.bodyMd(color: AppColors.onSurface),
               decoration: InputDecoration(
@@ -493,15 +667,10 @@ class _CheckSquare extends StatelessWidget {
               ? null
               : Border.all(color: AppColors.outlineVariant, width: 1.5),
         ),
-        // El diseño de Figma usa un cuadrado sólido turquesa, sin marca.
       ),
     );
   }
 }
-
-// ---------------------------------------------------------------------------
-// Botón principal
-// ---------------------------------------------------------------------------
 
 class _PrimaryButton extends StatelessWidget {
   const _PrimaryButton({required this.label, required this.onPressed});
@@ -516,7 +685,7 @@ class _PrimaryButton extends StatelessWidget {
       child: Container(
         height: 48,
         decoration: BoxDecoration(
-          color: AppColors.primaryContainer, // #00D2B4
+          color: AppColors.primaryContainer,
           borderRadius: BorderRadius.circular(12),
           boxShadow: const [
             BoxShadow(
@@ -542,7 +711,7 @@ class _PrimaryButton extends StatelessWidget {
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: AppText.labelLg(
-                  color: AppColors.onPrimaryContainer, // #005547
+                  color: AppColors.onPrimaryContainer,
                 ).copyWith(fontWeight: FontWeight.w700),
               ),
             ),

@@ -2,7 +2,7 @@ param(
   [string]$Tool = "get_design_context",
   [string]$NodeId = "10:218",
   [string]$OutText = "tools\figma_out.txt",
-  [string]$OutImage = "screenshots\figma_node.png",
+  [string]$OutImage = "",
   [string]$ExtraJson = "{}"
 )
 
@@ -71,7 +71,8 @@ foreach ($c in $json.result.content) {
     if ($OutImage) {
       $dir = Split-Path $OutImage -Parent
       if ($dir -and -not (Test-Path $dir)) { New-Item -ItemType Directory -Path $dir | Out-Null }
-      [IO.File]::WriteAllBytes((Resolve-Path -LiteralPath ".").Path + "\" + $OutImage, [Convert]::FromBase64String($c.data))
+      $fullPath = Join-Path (Get-Location).Path $OutImage
+      [IO.File]::WriteAllBytes($fullPath, [Convert]::FromBase64String($c.data))
       Write-Host "imagen -> $OutImage"
     }
   }
