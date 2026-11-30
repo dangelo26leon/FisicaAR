@@ -3,6 +3,7 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/theme/app_theme.dart';
+import '../home/home_screen.dart';
 
 /// Pantalla de Login y Registro — réplica de los frames "Login" (10:218)
 /// y "Register" (45:2) de Figma.
@@ -75,6 +76,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
         return;
       }
       _toast('Cuenta creada. Bienvenido a VectorLab AR');
+      _goHome();
       return;
     }
     final email = _email.text.trim();
@@ -84,6 +86,13 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
       return;
     }
     _toast('Bienvenido a VectorLab AR');
+    _goHome();
+  }
+
+  void _goHome() {
+    Navigator.of(context).pushReplacement(
+      MaterialPageRoute(builder: (_) => const HomeScreen()),
+    );
   }
 
   @override
