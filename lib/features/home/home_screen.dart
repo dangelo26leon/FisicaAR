@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/theme/app_theme.dart';
 import '../auth/login_screen.dart';
+import '../ar/ar_screen.dart';
 
 /// Pantalla Home — réplica exacta del frame "Home" de Figma (node 10:318).
 /// El componente Navbar se mantiene tal cual del diseño original sin modificaciones.
@@ -16,44 +17,31 @@ class HomeScreen extends ConsumerStatefulWidget {
   ConsumerState<HomeScreen> createState() => _HomeScreenState();
 }
 
+// Índice de pantalla seleccionada (0=Home/Laboratorio, 1=Camera AR, 2=Variables, 3=Resultados, 4=Perfil)
+int selectedScreenIndex = 0;
+
+// Lista de screens indexada por selectedScreenIndex
+final List<Widget> screens = [
+  const _HomeScreenContent(),
+  const ARScreen(),
+  const Scaffold(
+    body: Center(
+      child: Text('Variables - Por implementar', style: TextStyle(color: Color(0xFF9E9E9E))),
+    ),
+  ),
+  const Scaffold(
+    body: Center(
+      child: Text('Resultados - Por implementar', style: TextStyle(color: Color(0xFF9E9E9E))),
+    ),
+  ),
+  const Scaffold(
+    body: Center(
+      child: Text('Perfil - Por implementar', style: TextStyle(color: Color(0xFF9E9E9E))),
+    ),
+  ),
+];
+
 class _HomeScreenState extends ConsumerState<HomeScreen> {
-  // Opciones del navbar (configuración exacta del diseño Figma 86:33).
-  // Definidas como campo instanciado para ser usadas en build().
-  final List<NavOption> _options = const [
-    NavOption(
-      label: 'Laboratorio',
-      icon: 'assets/images/home/icon_nav_lab.svg',
-      labelActiveColor: const Color(0xFF64FFD4),
-      labelInactiveColor: AppColors.onSurfaceVariant,
-    ),
-    NavOption(
-      label: 'Cámara AR',
-      icon: 'assets/images/home/icon_nav_camera.svg',
-      labelActiveColor: const Color(0xFF64FFD4),
-      labelInactiveColor: AppColors.onSurfaceVariant,
-    ),
-    NavOption(
-      label: 'Variables',
-      icon: 'assets/images/home/icon_nav_variables.svg',
-      labelActiveColor: const Color(0xFF64FFD4),
-      labelInactiveColor: AppColors.onSurfaceVariant,
-    ),
-    NavOption(
-      label: 'Resultados',
-      icon: 'assets/images/home/icon_nav_results.svg',
-      labelActiveColor: const Color(0xFF64FFD4),
-      labelInactiveColor: AppColors.onSurfaceVariant,
-    ),
-    NavOption(
-      label: 'Perfil',
-      icon: 'assets/images/home/icon_nav_profile.svg',
-      labelActiveColor: const Color(0xFF64FFD4),
-      labelInactiveColor: AppColors.onSurfaceVariant,
-    ),
-  ];
-
-  int _selectedIndex = 0;
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -61,44 +49,56 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
       body: SafeArea(
         child: Stack(
           children: [
-            // --- Contenido principal dentro de un box con padding ---
-            SingleChildScrollView(
-              physics: const ClampingScrollPhysics(),
-              child: Container(
-                // 16px de padding horizontal como en el diseño Figma (px-[16px])
-                padding: const EdgeInsets.symmetric(horizontal: 16),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    // --- Saludo & estado gamificado ----------------------
-                    // Sin header superior, el saludo empieza en la parte superior
-                    // con pt-[8px] del diseño Figma
-                    Padding(
-                      padding: const EdgeInsets.only(top: 8),
-                      child: _GreetingHeader(),
-                    ),
-                    const SizedBox(height: 24), // gap-[24px]
-                    // --- Hero card AR -----------------------------------
-                    _HeroCard(),
-                    const SizedBox(height: 24), // gap-[24px]
-                    // --- Barra de inclusión cognitiva -------------------
-                    _FocusModeBar(),
-                    const SizedBox(height: 24), // gap-[24px]
-                    // --- Cuadrícula de acciones rápidas (2x2) -------------
-                    _ToolsGrid(),
-                    const SizedBox(height: 24), // gap-[24px]
-                    // --- Módulo en curso ----------------------------------
-                    _ActiveModuleCard(),
-                    const SizedBox(height: 24), // gap-[24px]
-                    // --- Micro-banner gamificado ------------------------
-                    _RewardBanner(),
-                    const SizedBox(height: 112), // pb-[112px]
-                  ],
-                ),
-              ),
+            IndexedStack(
+              index: selectedScreenIndex,
+              children: screens,
             ),
-            // --- Navbar fijo en la parte inferior, sin cambios -----
-            _NavBar(),
+            _NavBar(
+              onSelectIndex: (index) {
+                setState(() => selectedScreenIndex = index);
+              },
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+// --- Contenido del Home Screen (scrollable) ---
+class _HomeScreenContent extends StatelessWidget {
+  const _HomeScreenContent();
+
+  @override
+  Widget build(BuildContext context) {
+    return SingleChildScrollView(
+      physics: const ClampingScrollPhysics(),
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            // --- Saludo & estado gamificado ----------------------
+            Padding(
+              padding: const EdgeInsets.only(top: 8),
+              child: _GreetingHeader(),
+            ),
+            const SizedBox(height: 24),
+            // --- Hero card AR -----------------------------------
+            _HeroCard(),
+            const SizedBox(height: 24),
+            // --- Barra de inclusión cognitiva -------------------
+            _FocusModeBar(),
+            const SizedBox(height: 24),
+            // --- Cuadrícula de acciones rápidas (2x2) -------------
+            _ToolsGrid(),
+            const SizedBox(height: 24),
+            // --- Módulo en curso ----------------------------------
+            _ActiveModuleCard(),
+            const SizedBox(height: 24),
+            // --- Micro-banner gamificado ------------------------
+            _RewardBanner(),
+            const SizedBox(height: 112),
           ],
         ),
       ),
@@ -841,7 +841,9 @@ class _RewardBanner extends StatelessWidget {
 /// Navbar exacto del diseño Figma (node 86:33).
 /// Este componente se mantiene tal cual del diseño original sin modificaciones.
 class _NavBar extends StatefulWidget {
-  const _NavBar({super.key});
+  const _NavBar({super.key, this.onSelectIndex});
+
+  final void Function(int)? onSelectIndex;
 
   @override
   State<_NavBar> createState() => _NavBarState();
@@ -883,10 +885,9 @@ class _NavBarState extends State<_NavBar> {
     ),
   ];
 
-  int _selectedIndex = 0;
-
   void _onItemTapped(int index) {
-    setState(() => _selectedIndex = index);
+    setState(() {});
+    widget.onSelectIndex?.call(index);
   }
 
   @override
@@ -916,11 +917,11 @@ class _NavBarState extends State<_NavBar> {
             ),
             child: Row(
               children: _options.map((option) {
-                final isActive = _options.indexOf(option) == _selectedIndex;
+                final isActive = _options.indexOf(option) == selectedScreenIndex;
                 return Expanded(
                   child: GestureDetector(
                     behavior: HitTestBehavior.opaque,
-                    onTap: () => setState(() => _selectedIndex = _options.indexOf(option)),
+                    onTap: () => _onItemTapped(_options.indexOf(option)),
                     child: Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
